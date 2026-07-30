@@ -1,0 +1,7 @@
+{
+  "name": "garnish",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}
