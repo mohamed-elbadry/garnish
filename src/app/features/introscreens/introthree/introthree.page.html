@@ -1,0 +1,30 @@
+<app-headerintro></app-headerintro>
+
+<ion-content [fullscreen]="true">
+  <div class="intro-container">
+    <div class="intro-image">
+      <img src="assets/img/introone/introtwo.png" alt="Plans Made For You">
+    </div>
+    <div class="intro-content">
+      <h1 class="fw-bold fs-32">
+       Meals <span class="text-third">Made</span> <strong class="text-third">Simple</strong>
+      </h1>
+      <p class="fw-regular fs-16 text-intro">
+         Pick your meals, choose your delivery days, and manage your subscription with ease.
+      </p>
+      <div class="dots">
+        <span class="dot active"></span>
+        <span class="dot"></span>
+        <span class="dot"></span>
+      </div>
+      <div class="actions">
+        <button
+          class="fs-16 fw-medium continue-btn"
+          (click)="skip()">
+         Get Started
+        </button>
+        
+      </div>
+    </div>
+  </div>
+</ion-content>

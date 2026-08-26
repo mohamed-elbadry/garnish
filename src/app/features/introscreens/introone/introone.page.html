@@ -1,0 +1,35 @@
+<app-headerintro></app-headerintro>
+
+<ion-content [fullscreen]="true">
+  <div class="intro-container">
+    <div class="intro-image">
+      <img src="assets/img/introone/introone.png" alt="Plans Made For You">
+    </div>
+    <div class="intro-content">
+      <h1>
+        Plans <span>Made</span> For <strong>You</strong>
+      </h1>
+      <p class="fw-regular fs-16 text-intro">
+        Choose a meal plan that fits your lifestyle, goals,
+        and daily nutritional needs.
+      </p>
+      <div class="dots">
+        <span class="dot active"></span>
+        <span class="dot"></span>
+        <span class="dot"></span>
+      </div>
+      <div class="actions">
+        <button
+          class="continue-btn fs-16 fw-medium"
+          (click)="goToNext()">
+          Continue
+        </button>
+        <button
+          class="skip-btn fs-16 fw-medium"
+          (click)="skip()">
+          Skip
+        </button>
+      </div>
+    </div>
+  </div>
+</ion-content>

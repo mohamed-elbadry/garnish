@@ -1,0 +1,77 @@
+<ion-content [fullscreen]="true" class="on-borading">
+  <div class="signin-container">
+    <h2 class="fw-bold fs-16 lh-150 text-black ion-text-center">
+      Sign In
+    </h2>
+    <!-- Logo -->
+    <div class="ion-display-flex ion-justify-content-center ion-align-items-center mt-60">
+      <img src="../../../../assets/img/logo/garnish-logo.svg" alt="Garnish Logo" class="garnish-logo">
+    </div>
+
+    <!-- Heading -->
+    <div class="journey-title">
+      <h2>
+        Your
+        <span class="healthy">Healthy</span>
+        Journey
+      </h2>
+      <h2>
+        <span class="starts">Starts</span>
+        Here.
+      </h2>
+
+    </div>
+
+    <!-- Phone -->
+    <div class="phone-input">
+
+      <div class="country">
+
+        <img
+          src="../../../../assets/img/icon/flag-saudi-arabia.svg"
+          alt="Saudi Arabia"
+        >
+
+        <span class="text-intro fw-medium fs-14 lh-150">+966</span>
+
+      </div>
+
+      <ion-input
+        type="tel"
+        placeholder="Phone Number"
+        [(ngModel)]="phone">
+      </ion-input>
+
+      <span class="fw-medium fs-14 lh-150 text-black">
+        1/9
+      </span>
+
+      <span class="lock-icon">
+        <img src="../../../../assets/img/icon/mobile-phone.svg" alt="Mobile Phone Icon">
+      </span>
+
+    </div>
+
+    <!-- Sign In -->
+    <ion-button
+      expand="block"
+      class="signin-btn"
+      (click)="sendCode()">
+      <span class="fw-medium fs-16 lh-150 text-white">Sign In</span>
+      <span class="arrow">
+        →
+      </span>
+    </ion-button>
+
+    <!-- Guest -->
+    <ion-button
+      expand="block"
+      fill="outline"
+      class="guest-btn fw-medium fs-16 lh-150 text-second"
+      (click)="goToTab1()">
+      Continue as a Guest
+    </ion-button>
+
+  </div>
+
+</ion-content>

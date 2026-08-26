@@ -1,0 +1,20 @@
+  <ion-toolbar >
+  <ion-buttons slot="start">
+     <ion-button>  <img src="../../assets/img/icon/Granish_Logos.svg" style="cursor: pointer;"> </ion-button>
+  </ion-buttons>
+  <!-- <ion-title><h2 class="fw-black ion-text-center fs-20 text-dark">{{title}}</h2></ion-title> -->
+  <ion-buttons slot="end">
+     <div class="language-switcher">
+      <!-- English -->
+      <div class="language-option" [class.active]="selectedLanguage === 'en'" (click)="changeLanguage('en')">
+        <img src="assets/img/icon/flag-england.svg" alt="English" />
+        <span class="fw-medium fs-14">EN</span>
+      </div>
+      <!-- Arabic -->
+      <div class="language-option" [class.active]="selectedLanguage === 'ar'" (click)="changeLanguage('ar')">
+        <img src="assets/img/icon/flag-saudi-arabia.svg" alt="Arabic" />
+        <span class="fw-medium fs-14">AR</span>
+      </div>
+    </div>
+  </ion-buttons>
+</ion-toolbar>

@@ -1,0 +1,34 @@
+<ion-header [translucent]="true">
+  
+</ion-header>
+
+<ion-content [scrollY]="false" fullscreen="true" class="ion-padding">
+     <!-- Language Button -->
+    <div class="language-switcher">
+    
+      <!-- English -->
+      <div class="language-option" [class.active]="selectedLanguage === 'en'" (click)="changeLanguage('en')">
+        <img src="assets/img/icon/flag-england.svg" alt="English" />
+        <span class="fw-medium fs-14">EN</span>
+      </div>
+      <!-- Arabic -->
+      <div class="language-option" [class.active]="selectedLanguage === 'ar'" (click)="changeLanguage('ar')">
+        <img src="assets/img/icon/flag-saudi-arabia.svg" alt="Arabic" />
+        <span class="fw-medium fs-14">AR</span>
+      </div>
+    </div>
+    <video class="splash-image" #splashVideo>
+      <source src="assets/video/splash.mp4" type="video/mp4">
+    </video>
+      <!-- Buttons -->
+      <div class="actions ion-display-flex ion-justify-content-center g-13 position-absolute">
+        <button class="continue-btn bg-black text-white fw-medium fs-16"  (click)="goToNext()">
+          Continue
+        </button>
+      
+        <button class="skip-btn fw-medium fs-16">
+          Skip
+        </button>
+      </div>
+</ion-content>
+

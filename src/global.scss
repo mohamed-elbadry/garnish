@@ -35,3 +35,110 @@
 /* @import "@ionic/angular/css/palettes/dark.always.css"; */
 /* @import "@ionic/angular/css/palettes/dark.class.css"; */
 @import '@ionic/angular/css/palettes/dark.system.css';
+
+
+/*-----------font-----------*/
+@font-face {
+    font-family: 'Switzer-bold';
+    src: url(../src/assets/fonts/Switzer/Switzer-Bold.otf);
+}
+@font-face {
+    font-family: 'Switzer-medium';
+    src: url(../src/assets/fonts/Switzer/Switzer-Medium.otf);
+}
+@font-face {
+    font-family: 'Switzer-regular';
+    src: url(../src/assets/fonts/Switzer/Switzer-Regular.otf);
+}
+/*----------End-font-----------*/
+body{
+    direction: ltr;
+}
+.fw-bold{
+    font-family: 'Switzer-bold' !important;
+}
+.fw-medium{
+    font-family: 'Switzer-medium' !important;
+}
+.fw-regular{
+    font-family: 'Switzer-regular' !important;
+}
+/*-----------root-----------*/
+:root {
+    --third-color: #6A9F58 !important;
+    --second-color: #FB7D00 !important;
+    --intro-color:#5A5B5B !important;
+    --bg-black: #000000 !important;
+    --text-white: #FDFFFF !important;
+    --guest-color: #FCF8F0 !important;
+    --font-14: 14px !important;
+    --font-16: 16px !important;
+    --font-18: 18px !important;
+    --font-20: 20px !important;
+    --font-24: 24px !important;
+    --font-32: 32px !important;
+}
+/*----------End-root-----------*/
+/*-----------Colors-----------*/
+.bg-black{
+    background-color: var(--bg-black);
+}
+.text-third{
+    color: var(--third-color);
+}
+.text-second{
+    color: var(--second-color);
+}
+.text-white{
+    color: var(--text-white);
+}
+.text-intro{
+    color: var(--intro-color);
+}
+.text-black{
+    color: var(--bg-black);
+}
+.text-guest{
+    color: var(--guest-color);
+}
+/*----------End-Colors-----------*/
+/*-----------spasing-----------*/
+.g-6{
+    gap: 6px !important;
+}
+.g-13{
+    gap: 13px !important;
+}
+.lh-150{
+    line-height: 150% !important;
+}
+.mb-60{
+    margin-bottom: 60px !important;
+}
+.mt-60{
+    margin-top: 60px !important;
+}
+.m-0{
+    margin: 0px !important;
+}
+/*----------End-spasing-----------*/
+/*----------Font-size-----------*/
+.fs-14{
+    font-size: var(--font-14) !important;
+}
+.fs-16{
+    font-size: var(--font-16) !important;
+}
+.fs-18{
+    font-size: var(--font-18) !important;
+}
+.fs-20{
+    font-size: var(--font-20) !important;
+}
+.fs-24{
+    font-size: var(--font-24) !important;
+}
+.fs-32{
+    font-size: var(--font-32) !important;
+}
+/*----------End-Font-size-----------*/

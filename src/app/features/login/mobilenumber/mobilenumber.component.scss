@@ -1,0 +1,202 @@
+.on-borading {
+  --background: #f8f4e9;
+}
+
+.signin-container {
+  width: 100%;
+  max-width: 380px;
+  min-height: 100%;
+  margin: 0 auto;
+  padding: 32px 20px 30px;
+  box-sizing: border-box;
+}
+/* =========================
+   Journey Title
+========================= */
+
+.journey-title {
+  margin-top: 50px;
+  margin-bottom: 24px;
+}
+
+.journey-title h2 {
+  margin: 0;
+  font-size: 23px;
+  font-weight: 700;
+  line-height: 1.25;
+  text-align: left;
+  color: #111;
+}
+
+.journey-title h2 + h2 {
+  margin-top: 3px;
+}
+
+.healthy {
+  color: #6fa56b;
+}
+
+.starts {
+  color: #e88b2c;
+}
+
+/* =========================
+   Phone Input
+========================= */
+
+.phone-input {
+  width: 100%;
+  height: 58px;
+  display: flex;
+  align-items: center;
+  background: #ffffff;
+  border-radius: 30px;
+  padding: 0 14px;
+  box-sizing: border-box;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+   border: 1px solid #EFF1F1
+}
+
+/* Country */
+
+.country {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  white-space: nowrap;
+}
+
+.country img {
+  width: 24px;
+  height: 24px;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+
+/* Input */
+
+.phone-input ion-input {
+  flex: 1;
+  --padding-start: 10px;
+  --padding-end: 5px;
+  --color: #222;
+  --placeholder-color: #8c8c8c;
+  font-size: 14px;
+  line-height: 150%;
+ 
+}
+
+/* Steps */
+
+.steps {
+  font-size: 9px;
+  font-weight: 700;
+
+  color: #222;
+
+  margin-left: 5px;
+}
+
+/* Lock */
+
+.lock-icon {
+  width: 20px;
+  height: 20px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 11px;
+
+  margin-left: 7px;
+}
+
+/* =========================
+   Sign In Button
+========================= */
+
+.signin-btn {
+  --background: #000;
+  --background-activated: #222;
+  --background-hover: #222;
+
+  --border-radius: 30px;
+
+  height: 52px;
+
+  margin: 18px 0 12px;
+
+  --box-shadow: none;
+
+  font-size: 14px;
+  font-weight: 600;
+
+  text-transform: none;
+}
+
+.signin-btn::part(native) {
+  border-radius: 30px;
+}
+
+.signin-btn .arrow {
+  font-size: 22px;
+  margin-left: 10px;
+  line-height: 1;
+  color: #fff;
+}
+
+/* =========================
+   Guest Button
+========================= */
+
+.guest-btn {
+  --background: transparent;
+  --background-hover: #ffffff;
+  --border-color: #EFE7CC;
+  --border-width: 1px;
+  --border-style: solid;
+  --border-radius: 30px;
+  height: 52px;
+  margin: 0;
+  --box-shadow: none;
+  color: #222;
+  font-size: 14px;
+  font-weight: 600;
+  text-transform: none;
+}
+
+.guest-btn::part(native) {
+  border-radius: 30px;
+}
+
+/* =========================
+   Mobile
+========================= */
+
+@media (max-width: 360px) {
+
+  .signin-container {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+
+  .garnish-logo {
+    width: 170px;
+  }
+
+  .journey-title h2 {
+    font-size: 21px;
+  }
+
+  .phone-input {
+    height: 54px;
+  }
+
+  .signin-btn,
+  .guest-btn {
+    height: 50px;
+  }
+
+}

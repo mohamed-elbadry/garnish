@@ -1,0 +1,43 @@
+ion-toolbar
+{
+    --background: #FDF8E8;
+    --padding-top: 35px !important;
+    --padding-start: 12px !important;
+    --padding-end: 12px !important;
+}
+/*----------Header-----------*/
+.language-switcher {
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  padding: 4px;
+  background: #fff;
+  border-radius: 30px;
+}
+.language-option {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  height: 32px;
+  padding: 0 9px;
+  border-radius: 20px;
+  font-size: 13px;
+  color: #666;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.language-option img {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+}
+
+.language-option.active {
+  background: #000;
+  color: #fff;
+}
+app-header{
+    padding-top: 20px !important;
+}
